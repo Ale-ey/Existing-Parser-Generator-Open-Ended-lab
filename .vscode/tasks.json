@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Generate ANTLR JS Parser",
+      "type": "shell",
+      "command": "npm run gen",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "Run Parser (Parse Tree)",
+      "type": "shell",
+      "command": "npm start",
+      "problemMatcher": [],
+      "group": "test",
+      "dependsOn": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "Run Parser with Visitor (Evaluate)",
+      "type": "shell",
+      "command": "npm run eval",
+      "problemMatcher": [],
+      "group": "test",
+      "dependsOn": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ]
+}

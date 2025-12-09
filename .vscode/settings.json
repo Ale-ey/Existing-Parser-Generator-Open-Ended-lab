@@ -1,0 +1,18 @@
+{
+  "antlr4.generation": {
+    "mode": "external",
+    "language": "JavaScript",
+    "listeners": false,
+    "visitors": true
+  },
+  "antlr4.referencesCodeLens.enabled": true,
+  "antlr4.rrd.saveDir": "${workspaceFolder}/docs/diagrams",
+  "files.associations": {
+    "*.g4": "antlr"
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true
+  }
+}
